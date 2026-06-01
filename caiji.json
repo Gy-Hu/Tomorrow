@@ -112,17 +112,6 @@
             "timeout": 10
         },
         {
-            "key": "🌺豆瓣资源",
-            "name": "🌺豆瓣资源",
-            "type": 1,
-            "api": "https://caiji.dbzy.tv/api.php/provide/vod",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "filterable": 1,
-            "timeout": 10
-        },
-        {
             "key": "🌺豆瓣资源2",
             "name": "🌺豆瓣资源2",
             "type": 1,
@@ -226,39 +215,6 @@
             "name": "🌺光速资源",
             "type": 1,
             "api": "https://api.guangsuapi.com/api.php/provide/vod",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "filterable": 1,
-            "timeout": 10
-        },
-        {
-            "key": "🌺卧龙点播",
-            "name": "🌺卧龙点播",
-            "type": 1,
-            "api": "https://collect.wolongzyw.com/api.php/provide/vod",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "filterable": 1,
-            "timeout": 10
-        },
-        {
-            "key": "🌺卧龙资源",
-            "name": "🌺卧龙资源",
-            "type": 1,
-            "api": "https://collect.wolongzy.cc/api.php/provide/vod",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "filterable": 1,
-            "timeout": 10
-        },
-        {
-            "key": "🌺卧龙资源2",
-            "name": "🌺卧龙资源2",
-            "type": 1,
-            "api": "https://wolongzyw.com/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 1,
@@ -457,17 +413,6 @@
             "name": "🌺飘零资源",
             "type": 1,
             "api": "https://p2100.net/api.php/provide/vod",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "filterable": 1,
-            "timeout": 10
-        },
-        {
-            "key": "🌺魔爪资源",
-            "name": "🌺魔爪资源",
-            "type": 1,
-            "api": "https://mozhuazy.com/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 1,
